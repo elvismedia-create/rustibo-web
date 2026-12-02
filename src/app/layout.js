@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CookieConsent from "@/components/CookieConsent";
 import OrderNote from "@/components/OrderNote";
+import ServiceWorkerRegistration from "@/components/ServiceWorkerRegistration";
 
 const bebas = Bebas_Neue({
   weight: "400",
@@ -20,8 +21,14 @@ const manrope = Manrope({
 
 export const metadata = {
   metadataBase: new URL("https://www.rustibo.net"),
+  applicationName: "Rustibó",
   title: "Rustibo | Comida para llevar en Alzira",
   description: "Tu opción para cenar en Alzira. Pizzas, hamburguesas, pollo frito y más.",
+  appleWebApp: {
+    capable: true,
+    title: "Rustibó",
+    statusBarStyle: "default",
+  },
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
@@ -35,6 +42,7 @@ export const metadata = {
 export const viewport = {
   width: "device-width",
   initialScale: 1,
+  themeColor: "#c8e635",
 };
 
 export default function RootLayout({ children }) {
@@ -102,6 +110,7 @@ export default function RootLayout({ children }) {
         </main>
         <CookieConsent />
         <OrderNote />
+        <ServiceWorkerRegistration />
       </body>
     </html>
   );
