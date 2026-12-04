@@ -416,6 +416,10 @@ html.pwa-standalone .site-footer {
   display: none !important;
 }
 
+html.pwa-standalone .home-featured {
+  display: none !important;
+}
+
 html.pwa-standalone .pwa-app-nav {
   align-items: stretch;
   background: rgb(255 255 255 / 0.98);
