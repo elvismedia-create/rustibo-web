@@ -253,6 +253,14 @@ export default function Header() {
           <ShoppingBag size={20} strokeWidth={2.5} />
           Carta
         </Link>
+        <Link href="/promociones" prefetch={false} className="mobile-order-dock-secondary pwa-only-action pwa-promos">
+          <Star size={19} strokeWidth={2.5} />
+          Promos
+        </Link>
+        <a href="tel:962413948" className="mobile-order-dock-secondary pwa-only-action pwa-call">
+          <Phone size={19} strokeWidth={2.5} />
+          Llamar
+        </a>
         <button type="button" className={`mobile-order-dock-primary ${notePulse ? "order-note-trigger-pulse" : ""}`} onClick={() => window.dispatchEvent(new Event("rustibo:open-order-note"))}>
           <ShoppingBag size={21} strokeWidth={2.6} />
           Mi nota{noteCount > 0 ? ` · ${noteCount}` : ""}

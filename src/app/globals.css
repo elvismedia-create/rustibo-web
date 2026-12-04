@@ -396,6 +396,10 @@ h6,
   font-family: var(--font-body) !important;
 }
 
+.pwa-only-action {
+  display: none;
+}
+
 .footer-title {
   font-family: var(--font-display) !important;
   font-size: 18px;
@@ -2683,6 +2687,45 @@ button {
 @media (min-width: 1000px) and (max-width: 1180px) {
   .mobile-category-nav {
     padding-inline: 40px;
+  }
+}
+
+/* Installed PWA: compact app navigation with the most useful actions always at hand. */
+@media (display-mode: standalone) and (max-width: 1023px) {
+  .mobile-order-dock {
+    gap: 6px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .mobile-order-dock-primary,
+  .mobile-order-dock-secondary {
+    flex-direction: column;
+    font-size: 12px;
+    gap: 4px;
+    min-height: 48px;
+    padding: 8px 4px 7px;
+  }
+
+  .mobile-order-dock-primary svg,
+  .mobile-order-dock-secondary svg {
+    height: 18px;
+    width: 18px;
+  }
+
+  .pwa-only-action {
+    display: inline-flex;
+  }
+
+  .pwa-promos {
+    background: var(--color-red-price);
+    border-color: var(--color-red-price);
+  }
+
+  .pwa-call {
+    background: var(--color-green-bg);
+    color: var(--color-green-dark);
   }
 }
 
