@@ -1,4 +1,4 @@
-const CACHE_NAME = "rustibo-pwa-v1";
+const CACHE_NAME = "rustibo-pwa-v2";
 
 self.addEventListener("install", () => {
   self.skipWaiting();
@@ -18,8 +18,25 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   const request = event.request;
+  const url = new URL(request.url);
 
-  if (request.method !== "GET" || new URL(request.url).origin !== self.location.origin) {
+  if (request.method !== "GET" || url.origin !== self.location.origin) {
+    return;
+  }
+
+  const isStaticAsset = url.pathname.startsWith("/_next/static/") ||
+    /\.(?:css|js|png|jpg|jpeg|webp|avif|svg|ico|woff2?)$/i.test(url.pathname);
+
+  if (isStaticAsset) {
+    event.respondWith(
+      caches.match(request).then((cached) => cached || fetch(request).then((response) => {
+        if (response.ok && response.type === "basic") {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+        }
+        return response;
+      })),
+    );
     return;
   }
 
