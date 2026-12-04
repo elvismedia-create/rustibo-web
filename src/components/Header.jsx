@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ChevronDown, ChevronLeft, ChevronRight, MapPin, Menu, Phone, ShoppingBag, Star, Store } from "lucide-react";
+import { ChevronDown, ChevronLeft, ChevronRight, Home, MapPin, Menu, Phone, ShoppingBag, Star, Store } from "lucide-react";
 import { categoriasData } from "@/data/menuData";
 
 export default function Header() {
@@ -265,6 +265,25 @@ export default function Header() {
           <ShoppingBag size={21} strokeWidth={2.6} />
           Mi nota{noteCount > 0 ? ` · ${noteCount}` : ""}
         </button>
+      </nav>
+
+      <nav className="pwa-app-nav" aria-label="Navegación de la aplicación">
+        <Link href="/" prefetch={false} className={`pwa-app-nav-link ${isHome ? "is-active" : ""}`} aria-current={isHome ? "page" : undefined}>
+          <Home size={21} strokeWidth={2.4} />
+          <span>Inicio</span>
+        </Link>
+        <Link href="/carta" prefetch={false} className={`pwa-app-nav-link ${pathname.startsWith("/carta") || pathname.startsWith("/categoria/") ? "is-active" : ""}`} aria-current={pathname.startsWith("/carta") || pathname.startsWith("/categoria/") ? "page" : undefined}>
+          <ShoppingBag size={21} strokeWidth={2.4} />
+          <span>Carta</span>
+        </Link>
+        <Link href="/promociones" prefetch={false} className={`pwa-app-nav-link ${pathname.startsWith("/promociones") ? "is-active" : ""}`} aria-current={pathname.startsWith("/promociones") ? "page" : undefined}>
+          <Star size={21} strokeWidth={2.4} />
+          <span>Promos</span>
+        </Link>
+        <Link href="/novedades" prefetch={false} className={`pwa-app-nav-link ${pathname.startsWith("/novedades") || pathname.startsWith("/blog") ? "is-active" : ""}`} aria-current={pathname.startsWith("/novedades") || pathname.startsWith("/blog") ? "page" : undefined}>
+          <Store size={21} strokeWidth={2.4} />
+          <span>Novedades</span>
+        </Link>
       </nav>
     </>
   );
