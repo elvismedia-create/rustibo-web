@@ -285,6 +285,16 @@ export default function Header() {
           <span>Novedades</span>
         </Link>
       </nav>
+
+      <button
+        type="button"
+        className={`pwa-note-fab ${notePulse ? "order-note-trigger-pulse" : ""}`}
+        onClick={() => window.dispatchEvent(new Event("rustibo:open-order-note"))}
+        aria-label={`Abrir mi nota${noteCount > 0 ? `, ${noteCount} productos` : ""}`}
+      >
+        <ShoppingBag size={21} strokeWidth={2.6} />
+        <span>Mi nota{noteCount > 0 ? ` · ${noteCount}` : ""}</span>
+      </button>
     </>
   );
 }

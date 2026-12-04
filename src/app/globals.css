@@ -404,6 +404,10 @@ h6,
   display: none !important;
 }
 
+.pwa-note-fab {
+  display: none;
+}
+
 html.pwa-standalone .mobile-order-dock {
   display: none !important;
 }
@@ -439,6 +443,26 @@ html.pwa-standalone .pwa-app-nav-link {
   min-height: 48px;
   padding: 5px 2px 3px;
   text-transform: uppercase;
+}
+
+html.pwa-standalone .pwa-note-fab {
+  align-items: center;
+  background: var(--color-lime);
+  border: 2px solid var(--color-green-dark);
+  border-radius: 999px;
+  bottom: calc(76px + env(safe-area-inset-bottom));
+  box-shadow: 0 6px 18px rgb(0 0 0 / 0.18);
+  color: var(--color-green-dark);
+  display: inline-flex;
+  font-family: var(--font-display);
+  font-size: 15px;
+  gap: 7px;
+  min-height: 46px;
+  padding: 8px 15px 6px;
+  position: fixed;
+  right: 14px;
+  text-transform: uppercase;
+  z-index: 75;
 }
 
 .pwa-install-prompt {
