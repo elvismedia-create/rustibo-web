@@ -144,6 +144,7 @@ export const categoriasData = {
       { id: "ent21", nombre: "Finger de Queso (6u)", descripcion: "", precio: "4,50€" },
       { id: "ent22", nombre: "Finger de Pollo (6u)", descripcion: "", precio: "4,50€" },
       { id: "ent23", nombre: "Nuggets (6u)", descripcion: "", precio: "4,00€" },
+      { id: "ent37", nombre: "Nuggets Bacon Cheese (6u)", descripcion: "Nuggets rellenos de bacon y queso.", precio: "5,50€" },
       { id: "ent24", nombre: "Jalapeños", descripcion: "", precio: "1,30€ / ud" },
       { id: "ent25", nombre: "Albóndigas de Bacalao (6u)", descripcion: "", precio: "4,00€" },
       { id: "ent26", nombre: "Croquetas Caseras (6u)", descripcion: "Setas, ibérico o cocido.", precio: "4,00€" },
