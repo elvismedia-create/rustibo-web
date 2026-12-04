@@ -1,4 +1,4 @@
-const CACHE_NAME = "rustibo-pwa-v2";
+const CACHE_NAME = "rustibo-pwa-v3";
 
 self.addEventListener("install", () => {
   self.skipWaiting();
