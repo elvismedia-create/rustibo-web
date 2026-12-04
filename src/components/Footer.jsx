@@ -43,7 +43,7 @@ const footerColumns = [
 
 export default function Footer() {
   return (
-    <footer className="bg-[var(--color-green-bg)]">
+    <footer className="site-footer bg-[var(--color-green-bg)]">
       <div className="footer-grid mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 pb-10 pt-[60px] sm:px-6 min-[481px]:grid-cols-2 md:grid-cols-[1.25fr_repeat(4,1fr)] lg:px-8">
         <div className="footer-brand">
           <Image
