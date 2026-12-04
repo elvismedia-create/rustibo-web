@@ -6,6 +6,12 @@ export const metadata = metadataFromSeo(pageSeo.novedades);
 
 const novedades = [
   {
+    title: "Nuggets Bacon Cheese",
+    text: "Nuggets crujientes rellenos de bacon y queso. Seis unidades recién hechas para compartir o darte un capricho.",
+    image: "/images/novedad-nuggets-bacon-cheese.png",
+    href: "/categoria/entrantes",
+  },
+  {
     title: "Tex Mex",
     text: "Sabores potentes para pedir y compartir: nachos, burgers y ese punto picante que engancha. Ideal para una cena informal con mucho queso, salsas y bocados para el centro.",
     image: "/images/novedad-texmex.png",
