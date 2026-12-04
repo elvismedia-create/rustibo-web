@@ -400,6 +400,55 @@ h6,
   display: none;
 }
 
+.pwa-install-prompt {
+  align-items: center;
+  background: var(--color-green-dark);
+  border: 2px solid var(--color-lime);
+  border-radius: 16px;
+  bottom: calc(92px + env(safe-area-inset-bottom));
+  box-shadow: 0 8px 26px rgb(0 0 0 / 0.2);
+  color: var(--color-white);
+  display: flex;
+  gap: 10px;
+  left: 14px;
+  padding: 10px 12px;
+  position: fixed;
+  right: 14px;
+  z-index: 80;
+}
+
+.pwa-install-prompt span {
+  flex: 1;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.pwa-install-prompt > button:not(.pwa-install-dismiss) {
+  background: var(--color-lime);
+  border: 0;
+  border-radius: 999px;
+  color: var(--color-green-dark);
+  font-family: var(--font-display);
+  font-size: 16px;
+  padding: 8px 12px 6px;
+  text-transform: uppercase;
+}
+
+.pwa-install-dismiss {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: var(--color-white);
+  display: inline-flex;
+  padding: 2px;
+}
+
+@media (min-width: 1024px), (display-mode: standalone) {
+  .pwa-install-prompt {
+    display: none;
+  }
+}
+
 .footer-title {
   font-family: var(--font-display) !important;
   font-size: 18px;

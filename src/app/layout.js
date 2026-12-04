@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import CookieConsent from "@/components/CookieConsent";
 import OrderNote from "@/components/OrderNote";
 import ServiceWorkerRegistration from "@/components/ServiceWorkerRegistration";
+import PwaInstallPrompt from "@/components/PwaInstallPrompt";
 
 const bebas = Bebas_Neue({
   weight: "400",
@@ -111,6 +112,7 @@ export default function RootLayout({ children }) {
         <CookieConsent />
         <OrderNote />
         <ServiceWorkerRegistration />
+        <PwaInstallPrompt />
       </body>
     </html>
   );
