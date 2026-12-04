@@ -8,7 +8,7 @@ const novedades = [
   {
     title: "Nuggets Bacon Cheese",
     text: "Nuggets crujientes rellenos de bacon y queso. Seis unidades recién hechas para compartir o darte un capricho.",
-    image: "/images/novedad-nuggets-bacon-cheese.png",
+    image: "/images/novedad-nuggets-bacon-cheese.webp",
     href: "/categoria/entrantes",
   },
   {
