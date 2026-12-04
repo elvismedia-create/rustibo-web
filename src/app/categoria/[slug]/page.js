@@ -231,6 +231,7 @@ export default async function CategoryPage({ params }) {
                     return (
                       <article key={producto.id} className="menu-item-row flex justify-between">
                         <div className="min-w-0 flex-1">
+                          {producto.novedad && <span className="menu-item-new-badge">Novedad</span>}
                           <h3 className="menu-item-title">
                             {nombreSinUnidades.split("*").map((part, index, array) => (
                               <span key={index}>

@@ -1866,6 +1866,26 @@ button {
   text-transform: uppercase;
 }
 
+.menu-item-new-badge {
+  animation: novelty-badge-motion 1.8s ease-in-out infinite;
+  background: var(--color-red-price);
+  border-radius: 999px;
+  color: var(--color-white);
+  display: inline-flex;
+  font-family: var(--font-display);
+  font-size: 15px;
+  letter-spacing: 0.4px;
+  margin-bottom: 6px;
+  padding: 5px 11px 3px;
+  text-transform: uppercase;
+}
+
+@keyframes novelty-badge-motion {
+  0%, 100% { transform: translateX(0) rotate(0deg); }
+  35% { transform: translateX(3px) rotate(-1deg); }
+  70% { transform: translateX(-2px) rotate(1deg); }
+}
+
 .menu-item-unit {
   color: var(--color-green-medium);
   font-size: calc(1em - 4px);
