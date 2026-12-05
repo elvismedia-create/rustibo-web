@@ -359,6 +359,12 @@
   html.pwa-standalone .site-footer {
     display: block !important;
   }
+
+  .order-note-toast {
+    left: 14px !important;
+    max-width: calc(100vw - 28px);
+    right: auto !important;
+  }
 }
 
 /* En móvil, la navegación de la app también acompaña a la versión web. */
