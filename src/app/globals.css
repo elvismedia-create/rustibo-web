@@ -572,6 +572,23 @@ html.pwa-standalone .pwa-note-fab {
   font-weight: 700;
 }
 
+.pwa-install-copy {
+  display: grid;
+  flex: 1;
+  gap: 2px;
+  min-width: 0;
+}
+
+.pwa-install-copy strong {
+  font-size: 13px;
+}
+
+.pwa-install-copy small {
+  color: rgb(255 255 255 / 0.84);
+  font-size: 11px;
+  line-height: 1.2;
+}
+
 .pwa-install-prompt > button:not(.pwa-install-dismiss) {
   background: var(--color-lime);
   border: 0;
