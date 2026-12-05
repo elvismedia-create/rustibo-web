@@ -41,7 +41,7 @@ export default function PromocionesPage() {
 
       <div className="grid gap-6 md:grid-cols-2">
         {promos.map((promo) => (
-          <Link key={promo.title} href={promo.href} className="group block transition hover:brightness-95">
+          <Link key={promo.title} href={promo.href} className="promo-offer-card group block transition hover:brightness-95">
             <span className="promo-store-badge font-brand-menu mb-3 inline-flex items-center gap-2 rounded-full bg-[var(--color-lime)] px-4 py-2 text-lg uppercase text-[var(--color-green-dark)]">
               <Store size={18} strokeWidth={2.4} />
               Recoger en tienda
@@ -52,13 +52,13 @@ export default function PromocionesPage() {
                 style={{ backgroundImage: `url('${promo.image}')` }}
               />
             </div>
-            <div className="mt-4 flex items-start justify-between gap-4 px-1">
+            <div className="promo-offer-copy mt-4 flex items-start justify-between gap-4 px-1">
               <div>
-                <p className="text-lg font-semibold uppercase text-[var(--color-green-medium)]">{promo.price}</p>
+                <p className="promo-offer-price text-lg font-semibold uppercase text-[var(--color-green-medium)]">{promo.price}</p>
                 <h2 className="promotions-offer-title text-5xl uppercase leading-none text-[var(--color-green-dark)]">{promo.title}</h2>
-                <p className="mt-2 max-w-xl font-normal text-[var(--color-gray-text)]">{promo.detail}</p>
+                <p className="promo-offer-detail mt-2 max-w-xl font-normal text-[var(--color-gray-text)]">{promo.detail}</p>
               </div>
-              <span className="font-brand-menu inline-flex shrink-0 items-center gap-2 rounded-full bg-[var(--color-lime)] px-5 py-3 uppercase text-[var(--color-green-dark)]">
+              <span className="promo-offer-action font-brand-menu inline-flex shrink-0 items-center gap-2 rounded-full bg-[var(--color-lime)] px-5 py-3 uppercase text-[var(--color-green-dark)]">
                 Ver carta <ArrowRight size={18} />
               </span>
             </div>

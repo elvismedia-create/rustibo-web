@@ -2825,6 +2825,43 @@ button {
 }
 
 @media (max-width: 1023px) {
+  .promo-offer-copy {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 14px;
+  }
+
+  .promo-offer-copy > div {
+    min-width: 0;
+  }
+
+  .promo-offer-price {
+    font-size: 16px;
+    line-height: 1.05;
+    margin: 0;
+  }
+
+  .promo-offer-card .promotions-offer-title {
+    font-size: clamp(29px, 5.2vw, 42px) !important;
+    line-height: .98;
+  }
+
+  .promo-offer-detail {
+    font-size: 16px;
+    line-height: 1.42;
+    margin-top: 8px;
+    max-width: none;
+  }
+
+  .promo-offer-action {
+    align-self: flex-start;
+    justify-content: center;
+    min-height: 48px;
+    margin-top: 2px;
+    padding: 12px 20px 10px;
+  }
+
   .featured-ticker-group { min-height: 64px; }
   .featured-ticker-item { gap: 9px; padding-inline: 17px; }
   .featured-ticker-detail { font-size: 12px; }
