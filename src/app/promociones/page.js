@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, BadgePercent, Phone, Store } from "lucide-react";
+import { ArrowRight, Phone, Store } from "lucide-react";
 import { metadataFromSeo, pageSeo } from "@/data/seoData";
 
 export const metadata = metadataFromSeo(pageSeo.promociones);
@@ -32,7 +32,6 @@ export default function PromocionesPage() {
   return (
     <main className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
       <div className="promotions-hero mb-8 rounded-[28px] bg-[var(--color-green-dark)] p-8 text-[var(--color-white)] md:p-12">
-        <BadgePercent className="mb-5 text-[var(--color-lime)]" size={42} />
         <h1 className="promotions-title text-6xl uppercase leading-none md:text-8xl">Promociones Rustibo</h1>
         <p className="promotions-intro mt-4 max-w-2xl text-lg font-normal text-[var(--color-white)]">
           Ofertas pensadas para pedir rápido, compartir fácil y cenar bien en Alzira.
