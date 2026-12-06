@@ -355,6 +355,34 @@
   }
 }
 
+/* Compact category heroes on mobile and in the installed app. */
+@media (max-width: 640px) {
+  .category-hero-media {
+    aspect-ratio: 2.3 / 1;
+  }
+
+  .category-hero-content {
+    padding: 14px 16px 15px;
+  }
+
+  .category-hero-title {
+    font-size: clamp(24px, 7vw, 29px);
+  }
+
+  .category-hero-description {
+    font-size: 13px;
+    line-height: 1.3;
+    margin-top: 6px;
+  }
+
+  .category-hero-content .order-button {
+    font-size: 15px;
+    margin-top: 9px;
+    min-height: 38px;
+    padding: 8px 14px;
+  }
+}
+
 @media (max-width: 640px) {
   html.pwa-standalone .site-footer {
     display: block !important;
