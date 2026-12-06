@@ -109,12 +109,12 @@ export default function HomeHeroSlider() {
               {slide.text}
             </p>
             <div className="home-hero-actions mt-7 flex flex-wrap gap-4">
-              <a href="tel:962413948" tabIndex={index === activeSlide ? undefined : -1} className="order-button font-brand-menu inline-flex items-center gap-2 rounded-2xl px-8 py-4 text-xl uppercase">
-                Llamar ahora
+              <a href="tel:962413948" aria-label="Llamar ahora" tabIndex={index === activeSlide ? undefined : -1} className="order-button font-brand-menu inline-flex items-center gap-2 rounded-2xl px-8 py-4 text-xl uppercase">
+                <span className="home-hero-action-label">Llamar ahora</span>
                 <Phone size={22} />
               </a>
-              <Link href={slide.secondaryHref} tabIndex={index === activeSlide ? undefined : -1} className="font-brand-menu inline-flex items-center gap-2 rounded-2xl border-2 border-[var(--color-white)] px-8 py-4 text-xl uppercase text-[var(--color-white)] hover:bg-[var(--color-white)] hover:text-[var(--color-green-dark)]">
-                {slide.secondaryLabel}
+              <Link href={slide.secondaryHref} aria-label={slide.secondaryLabel} tabIndex={index === activeSlide ? undefined : -1} className="font-brand-menu inline-flex items-center gap-2 rounded-2xl border-2 border-[var(--color-white)] px-8 py-4 text-xl uppercase text-[var(--color-white)] hover:bg-[var(--color-white)] hover:text-[var(--color-green-dark)]">
+                <span className="home-hero-action-label">{slide.secondaryLabel}</span>
                 <ArrowRight size={22} />
               </Link>
             </div>
