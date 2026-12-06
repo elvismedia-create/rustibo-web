@@ -360,6 +360,11 @@
   .mobile-category-scroll { padding-bottom: 9px !important; padding-top: 9px !important; }
   .mobile-category-link { font-size: 15px !important; font-weight: 800 !important; }
   .home-hero-content { padding-right: 12px !important; }
+  .home-hero-content :is(h1, h2) {
+    max-width: none !important;
+    width: 100% !important;
+  }
+  .home-hero-content :is(h1, h2) > span { white-space: normal !important; }
   .home-hero-actions {
     display: none !important;
   }
