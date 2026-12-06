@@ -63,7 +63,9 @@ export default function AddToOrderNote({ product, category }) {
   return (
     <div className="order-note-add-options" aria-label={`Añadir ${product.nombre} a la nota`}>
       {options.map((option) => {
-        const name = option.size ? `${product.nombre} (${option.size})` : product.nombre;
+        const name = category === "pizzas"
+          ? `Pizza - ${product.nombre}${option.size ? ` - ${option.size}` : ""}`
+          : option.size ? `${product.nombre} (${option.size})` : product.nombre;
         const id = `${category}:${product.id}:${option.size || "normal"}`;
         return (
           <button

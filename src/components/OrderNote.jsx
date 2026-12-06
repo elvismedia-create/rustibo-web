@@ -11,6 +11,7 @@ export default function OrderNote() {
   const [isOpen, setIsOpen] = useState(false);
   const [notePulse, setNotePulse] = useState(false);
   const [addedNotice, setAddedNotice] = useState("");
+  const [promoDay, setPromoDay] = useState(null);
 
   useEffect(() => {
     const readItems = (event) => {
@@ -21,6 +22,7 @@ export default function OrderNote() {
       setItems(Array.isArray(nextItems) ? nextItems : []);
     };
     readItems();
+    const promoDayTimer = window.setTimeout(() => setPromoDay(new Date().getDay()), 0);
     window.addEventListener("rustibo:order-note", readItems);
     window.addEventListener("storage", readItems);
     const open = () => setIsOpen(true);
@@ -46,10 +48,30 @@ export default function OrderNote() {
       window.removeEventListener("rustibo:order-item-added", showAddedFeedback);
       window.clearTimeout(pulseTimer);
       window.clearTimeout(noticeTimer);
+      window.clearTimeout(promoDayTimer);
     };
   }, []);
 
   const total = useMemo(() => items.reduce((sum, item) => sum + item.cents * item.quantity, 0), [items]);
+  const pizzaCount = useMemo(
+    () => items.filter((item) => item.category === "pizzas").reduce((sum, item) => sum + item.quantity, 0),
+    [items],
+  );
+  const pizzaPromo = useMemo(() => {
+    if (promoDay === null || pizzaCount === 0) return null;
+
+    const isWeekend = promoDay === 0 || promoDay === 6;
+    const target = isWeekend ? 3 : 2;
+    const missing = Math.max(0, target - pizzaCount);
+
+    return {
+      label: isWeekend ? "Promo fin de semana · 3x2 en pizzas" : "Promo entre semana · 50% en la 2ª pizza",
+      message: missing
+        ? `Te falta${missing === 1 ? "" : "n"} ${missing} pizza${missing === 1 ? "" : "s"} para activar la promoción.`
+        : isWeekend ? "¡Promoción disponible: 3x2 en pizzas!" : "¡Promoción disponible: 50% en la 2ª pizza!",
+      active: missing === 0,
+    };
+  }, [pizzaCount, promoDay]);
 
   const updateQuantity = (id, amount) => {
     const updated = items.map((item) => item.id === id ? { ...item, quantity: item.quantity + amount } : item)
@@ -109,6 +131,13 @@ export default function OrderNote() {
                     </article>
                   ))}
                 </div>
+                {pizzaPromo && (
+                  <div className={`order-note-promo ${pizzaPromo.active ? "is-active" : ""}`} role="status">
+                    <strong>{pizzaPromo.label}</strong>
+                    <span>{pizzaPromo.message}</span>
+                    <small>Exclusiva para pedidos de pizzas para recoger en tienda.</small>
+                  </div>
+                )}
                 <div className="order-note-total"><span>Total orientativo</span><strong>{formatPrice(total)}</strong></div>
                 <p className="order-note-disclaimer">Anota aquí lo que quieres y llámanos para hacer el pedido. Los precios pueden variar.</p>
                 <a className="order-note-call" href="tel:962413948"><Phone size={19} /> Llamar al 962 41 39 48</a>

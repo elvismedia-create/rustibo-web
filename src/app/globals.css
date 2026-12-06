@@ -1610,6 +1610,41 @@ button {
   padding-top: 13px;
 }
 
+.order-note-promo {
+  background: #fff3d7;
+  border: 2px solid #e3b52c;
+  border-radius: 12px;
+  color: #4a3a12;
+  display: grid;
+  gap: 3px;
+  margin: 12px 0 4px;
+  padding: 11px 13px;
+}
+
+.order-note-promo.is-active {
+  background: #eef7d5;
+  border-color: var(--color-lime);
+  color: var(--color-green-dark);
+}
+
+.order-note-promo strong {
+  font-size: 13px;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+.order-note-promo span {
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.order-note-promo small {
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
 .order-note-total span { font-size: 14px; font-weight: 700; }
 .order-note-total strong { color: #253b2b; font-family: var(--font-display), sans-serif; font-size: 30px; }
 .order-note-disclaimer {
