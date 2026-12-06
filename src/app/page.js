@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Clock, CreditCard, MapPin, Search } from "lucide-react";
+import { ArrowRight, Clock, CreditCard, MapPin, Search, Store } from "lucide-react";
 import HomeHeroSlider from "@/components/HomeHeroSlider";
 import { homeSeo, metadataFromSeo } from "@/data/seoData";
 
@@ -173,9 +173,13 @@ export default function Home() {
             <Link
               key={promo.title}
               href={promo.href}
-              className="surface-bordered group block shrink-0 snap-start overflow-hidden rounded-2xl transition hover:brightness-95"
+              className="home-promo-card surface-bordered group relative block shrink-0 snap-start overflow-hidden rounded-2xl transition hover:brightness-95"
               style={{ width: "calc(33.333% - 14px)", minWidth: "280px" }}
             >
+              <span className="home-promo-store-badge" aria-label="Recoger en tienda">
+                <Store size={16} strokeWidth={2.5} />
+                Recoger en tienda
+              </span>
               <div className="promo-card-image relative h-[280px] overflow-hidden rounded-t-2xl rounded-b-none">
                 <Image
                   src={promo.image}

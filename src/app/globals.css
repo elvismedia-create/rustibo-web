@@ -355,6 +355,8 @@
   }
 }
 
+.home-promo-store-badge { display: none; }
+
 /* Final mobile/app polish for category navigation and home hero controls. */
 @media (max-width: 640px) {
   .mobile-category-scroll { padding-bottom: 9px !important; padding-top: 9px !important; }
@@ -406,6 +408,22 @@
   }
   .home-promos .promo-card-image::after { display: none !important; }
   .home-promos .promo-info-panel { display: none !important; }
+  .home-promo-store-badge {
+    align-items: center;
+    background: var(--color-lime);
+    border-radius: 999px;
+    color: var(--color-green-dark);
+    display: inline-flex;
+    font-family: var(--font-display), sans-serif;
+    font-size: 13px;
+    gap: 6px;
+    left: 10px;
+    padding: 7px 11px 6px;
+    position: absolute;
+    text-transform: uppercase;
+    top: 10px;
+    z-index: 3;
+  }
   .category-hero-media { aspect-ratio: 2.7 / 1 !important; }
   .category-hero-content {
     align-items: center !important;
