@@ -358,29 +358,11 @@
 /* Final mobile/app polish for category navigation and home hero controls. */
 @media (max-width: 640px) {
   .mobile-category-scroll { padding-bottom: 9px !important; padding-top: 9px !important; }
-  .mobile-category-link { font-weight: 800 !important; }
-  .home-hero-content { padding-right: 68px !important; }
+  .mobile-category-link { font-size: 15px !important; font-weight: 800 !important; }
+  .home-hero-content { padding-right: 12px !important; }
   .home-hero-actions {
-    align-items: center !important;
-    flex-direction: column !important;
-    gap: 8px !important;
-    margin: 0 !important;
-    position: absolute !important;
-    right: 12px !important;
-    top: 50% !important;
-    transform: translateY(-50%) !important;
-    width: auto !important;
-    z-index: 2;
+    display: none !important;
   }
-  .home-hero-actions a {
-    border-radius: 999px !important;
-    height: 42px !important;
-    min-height: 42px !important;
-    padding: 0 !important;
-    width: 42px !important;
-  }
-  .home-hero-action-label { display: none; }
-  .home-hero-actions svg { height: 19px !important; width: 19px !important; }
   .category-hero-media { aspect-ratio: 2.7 / 1 !important; }
   .category-hero-content {
     align-items: center !important;
