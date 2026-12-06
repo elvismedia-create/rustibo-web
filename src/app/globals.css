@@ -366,9 +366,14 @@
     width: auto !important;
   }
   .home-hero-content :is(h1, h2) > span {
-    display: block !important;
-    white-space: normal !important;
+    display: inline !important;
+    white-space: nowrap !important;
   }
+  .home-hero-content :is(h1, h2) {
+    font-size: clamp(16px, 5.2vw, 22px) !important;
+    white-space: nowrap !important;
+  }
+  .home-hero-content :is(h1, h2) > span + span { margin-left: .28em; }
   .home-hero-actions {
     display: none !important;
   }
