@@ -373,6 +373,7 @@
     display: none !important;
   }
   .home-hero-dots { display: none !important; }
+  .home-featured { display: none !important; }
   .category-hero-media { aspect-ratio: 2.7 / 1 !important; }
   .category-hero-content {
     align-items: center !important;
