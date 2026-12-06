@@ -358,26 +358,36 @@
 /* Compact category heroes on mobile and in the installed app. */
 @media (max-width: 640px) {
   .category-hero-media {
-    aspect-ratio: 2.3 / 1;
+    aspect-ratio: 2.7 / 1;
   }
 
   .category-hero-content {
+    align-items: center;
+    column-gap: 12px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
     padding: 14px 16px 15px;
   }
 
   .category-hero-title {
     font-size: clamp(24px, 7vw, 29px);
+    grid-column: 1;
   }
 
   .category-hero-description {
+    -webkit-line-clamp: 1;
     font-size: 13px;
+    grid-column: 1;
     line-height: 1.3;
     margin-top: 6px;
   }
 
   .category-hero-content .order-button {
+    align-self: center;
     font-size: 15px;
-    margin-top: 9px;
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    margin-top: 0;
     min-height: 38px;
     padding: 8px 14px;
   }
