@@ -68,10 +68,28 @@ export default function OrderNote() {
       label: isWeekend ? "Promo fin de semana · 3x2 en pizzas" : "Promo entre semana · 50% en la 2ª pizza",
       message: missing
         ? `Te falta${missing === 1 ? "" : "n"} ${missing} pizza${missing === 1 ? "" : "s"} para activar la promoción.`
-        : isWeekend ? "¡Promoción disponible: 3x2 en pizzas!" : "¡Promoción disponible: 50% en la 2ª pizza!",
+        : "¡Promoción activada!",
       active: missing === 0,
     };
   }, [pizzaCount, promoDay]);
+  const promoDiscount = useMemo(() => {
+    if (promoDay === null) return 0;
+
+    const pizzaPrices = items
+      .filter((item) => item.category === "pizzas")
+      .flatMap((item) => Array.from({ length: item.quantity }, () => item.cents))
+      .sort((a, b) => a - b);
+    const isWeekend = promoDay === 0 || promoDay === 6;
+    const groupSize = isWeekend ? 3 : 2;
+    let discount = 0;
+
+    for (let index = 0; index + groupSize <= pizzaPrices.length; index += groupSize) {
+      discount += isWeekend ? pizzaPrices[index] : Math.round(pizzaPrices[index] / 2);
+    }
+
+    return discount;
+  }, [items, promoDay]);
+  const totalWithPromo = total - promoDiscount;
 
   const updateQuantity = (id, amount) => {
     const updated = items.map((item) => item.id === id ? { ...item, quantity: item.quantity + amount } : item)
@@ -138,7 +156,10 @@ export default function OrderNote() {
                     <small>Exclusiva para pedidos de pizzas para recoger en tienda.</small>
                   </div>
                 )}
-                <div className="order-note-total"><span>Total orientativo</span><strong>{formatPrice(total)}</strong></div>
+                {promoDiscount > 0 && (
+                  <div className="order-note-discount"><span>Descuento promoción</span><strong>-{formatPrice(promoDiscount)}</strong></div>
+                )}
+                <div className="order-note-total"><span>Total orientativo</span><strong>{formatPrice(totalWithPromo)}</strong></div>
                 <p className="order-note-disclaimer">Anota aquí lo que quieres y llámanos para hacer el pedido. Los precios pueden variar.</p>
                 <a className="order-note-call" href="tel:962413948"><Phone size={19} /> Llamar al 962 41 39 48</a>
               </>
@@ -146,7 +167,6 @@ export default function OrderNote() {
               <div className="order-note-empty"><ReceiptText size={36} /><strong>Tu nota está vacía</strong><p>Añade platos desde la carta y aparecerán aquí con su precio.</p></div>
             )}
             <footer className="order-note-footer">
-              <span>Esta nota solo sirve para apuntar. El pedido se realiza por teléfono.</span>
               <strong>Envío a domicilio: pedido mínimo de 12 €.</strong>
             </footer>
           </section>

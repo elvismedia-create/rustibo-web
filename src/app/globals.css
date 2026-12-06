@@ -1647,6 +1647,18 @@ button {
 
 .order-note-total span { font-size: 14px; font-weight: 700; }
 .order-note-total strong { color: #253b2b; font-family: var(--font-display), sans-serif; font-size: 30px; }
+.order-note-discount {
+  align-items: center;
+  color: #3d733f;
+  display: flex;
+  font-size: 13px;
+  font-weight: 800;
+  justify-content: space-between;
+  margin: 11px 0 0;
+}
+
+.order-note-discount strong { color: #3d733f; }
+
 .order-note-disclaimer {
   background: #eef4e4;
   border-left: 4px solid var(--color-lime);
@@ -1685,7 +1697,7 @@ button {
   font-weight: 800;
   gap: 6px;
   justify-content: center;
-  margin: 0 0 12px auto;
+  margin: 16px 0 12px auto;
   min-height: 38px;
   padding: 7px 11px;
   transition: background-color 160ms ease, border-color 160ms ease;
