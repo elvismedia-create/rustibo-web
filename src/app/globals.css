@@ -411,17 +411,17 @@
   .home-promo-store-badge {
     align-items: center;
     background: var(--color-lime);
-    border-radius: 999px;
+    border: 2px solid var(--color-green-dark);
+    border-radius: 50%;
     color: var(--color-green-dark);
     display: inline-flex;
-    font-family: var(--font-display), sans-serif;
-    font-size: 13px;
-    gap: 6px;
+    height: 34px;
+    justify-content: center;
     left: 10px;
-    padding: 7px 11px 6px;
+    padding: 0;
     position: absolute;
-    text-transform: uppercase;
     top: 10px;
+    width: 34px;
     z-index: 3;
   }
   .category-hero-media { aspect-ratio: 2.7 / 1 !important; }

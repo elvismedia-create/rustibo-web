@@ -178,7 +178,6 @@ export default function Home() {
             >
               <span className="home-promo-store-badge" aria-label="Recoger en tienda">
                 <Store size={16} strokeWidth={2.5} />
-                Recoger en tienda
               </span>
               <div className="promo-card-image relative h-[280px] overflow-hidden rounded-t-2xl rounded-b-none">
                 <Image
