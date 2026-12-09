@@ -149,7 +149,6 @@ export const categoriasData = {
       { id: "ent25", nombre: "Albóndigas de Bacalao (6u)", descripcion: "", precio: "4,00€" },
       { id: "ent26", nombre: "Croquetas Caseras (6u)", descripcion: "Setas, ibérico o cocido.", precio: "4,00€" },
       { id: "ent27", nombre: "Croquetas Pollo o Jamón (6u)", descripcion: "Pollo o Jamón.", precio: "4,00€" },
-      { id: "ent28", nombre: "Croquetas Bogavante (6u)", descripcion: "Bogavante.", precio: "5,50€" },
       { id: "ent36", nombre: "Croquetas de Boletus", descripcion: "Con huevos al plato y trufa.", precio: "6,50€" },
       { id: "ent29", nombre: "Pinchos Morunos (1u)", descripcion: "", precio: "2,50€" },
       { id: "ent30", nombre: "Aros de Cebolla", descripcion: "", precio: "4,00€" },
