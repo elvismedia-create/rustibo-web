@@ -41,6 +41,14 @@
   padding: 46px max(16px, 4vw) 80px;
 }
 
+.christmas-page .category-back-link {
+  color: var(--color-lime);
+}
+
+.christmas-page .category-back-link:hover {
+  color: var(--color-white);
+}
+
 .christmas-intro,
 .christmas-slider-desktop,
 .christmas-slider-mobile,
