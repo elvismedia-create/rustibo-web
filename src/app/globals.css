@@ -156,6 +156,10 @@
   width: 100%;
 }
 
+.christmas-category-hero .category-hero-media {
+  background-position: center;
+}
+
 .christmas-menu-sliders { margin: 42px auto 0; max-width: 1180px; }
 .christmas-slider-desktop { background: var(--christmas-black); padding: 24px; }
 .christmas-slider-layout { display: grid; gap: clamp(24px, 5vw, 70px); grid-template-columns: minmax(230px, 0.8fr) minmax(0, 1.2fr); }

@@ -1,7 +1,6 @@
-import Image from "next/image";
-import Link from "next/link";
-import { ArrowRight, Phone, Sparkles } from "lucide-react";
+import { Phone, Sparkles } from "lucide-react";
 import ChristmasMenuSlider from "@/components/ChristmasMenuSlider";
+import BackLink from "@/components/BackLink";
 
 export const metadata = {
   title: "Menú de Navidad en Alzira | Rustibó",
@@ -18,18 +17,22 @@ export const metadata = {
 export default function MenuNavidadPage() {
   return (
     <main className="christmas-page">
-      <section className="christmas-intro">
-        <div className="christmas-intro-copy">
-          <p className="christmas-kicker"><Sparkles size={17} /> Edición especial</p>
-          <h1>Cena de <em>Navidad</em></h1>
-          <p className="christmas-intro-text">Un menú para compartir, celebrar y terminar el año con sabor Rustibó.</p>
-          <div className="christmas-intro-actions">
-            <a href="tel:962413948" className="christmas-primary-action"><Phone size={19} /> Reservar por teléfono</a>
-            <Link href="/" className="christmas-secondary-action">Volver a Rustibó <ArrowRight size={18} /></Link>
+      <section className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+        <BackLink />
+        <div className="category-hero-card christmas-category-hero relative overflow-hidden rounded-[28px] border border-[var(--color-green-border)] bg-[var(--color-green-dark)] text-[var(--color-white)]">
+          <div
+            className="category-hero-media absolute inset-0 bg-cover bg-center"
+            style={{ backgroundImage: "url('/images/menu-navidad-rustibo-alzira-2026.webp')" }}
+          />
+          <div className="category-hero-content relative z-10 max-w-lg px-6 py-10 sm:px-10 lg:px-14 lg:py-12 bg-gradient-to-r from-[var(--color-green-dark)] via-[var(--color-green-dark)]/80 to-transparent">
+            <p className="christmas-kicker"><Sparkles size={17} /> Edición especial</p>
+            <h1 className="category-hero-title mt-3 uppercase leading-none">Cena de Navidad</h1>
+            <p className="category-hero-description mt-4 font-normal leading-relaxed text-[var(--color-white)]">Un menú especial para compartir, celebrar y terminar el año con sabor Rustibó.</p>
+            <a href="tel:962413948" className="order-button font-brand-menu mt-5 inline-flex items-center gap-2 rounded-2xl px-7 py-4 text-xl uppercase">
+              <Phone size={21} />
+              Reservar por teléfono
+            </a>
           </div>
-        </div>
-        <div className="christmas-intro-art">
-          <Image src="/images/menu-navidad-rustibo.png" alt="Cartel de la Cena de Navidad de Rustibó" fill priority sizes="(max-width: 640px) 88vw, 390px" />
         </div>
       </section>
 
