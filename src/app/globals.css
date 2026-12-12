@@ -30,6 +30,187 @@
   --section-gap: 38px;
 }
 
+/* Christmas menu page */
+.christmas-page {
+  --christmas-ink: #e8dfbf;
+  --christmas-gold: #b6bd58;
+  --christmas-black: #111514;
+  background: #101413;
+  color: var(--christmas-ink);
+  min-height: 100vh;
+  padding: 46px max(16px, 4vw) 80px;
+}
+
+.christmas-intro,
+.christmas-slider-desktop,
+.christmas-slider-mobile,
+.christmas-contact-card {
+  border: 1px solid rgba(182, 189, 88, 0.6);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+  margin-inline: auto;
+  max-width: 1180px;
+}
+
+.christmas-intro {
+  align-items: center;
+  background: radial-gradient(circle at 20% 20%, rgba(182, 189, 88, 0.16), transparent 34%), var(--christmas-black);
+  display: grid;
+  gap: clamp(24px, 5vw, 76px);
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 390px);
+  overflow: hidden;
+  padding: clamp(28px, 5vw, 72px);
+  position: relative;
+}
+
+.christmas-intro::before,
+.christmas-intro::after {
+  color: rgba(182, 189, 88, 0.7);
+  content: "✦";
+  font-size: 34px;
+  position: absolute;
+}
+
+.christmas-intro::before { left: 28px; top: 24px; }
+.christmas-intro::after { bottom: 24px; right: 28px; }
+
+.christmas-intro-copy { max-width: 620px; }
+
+.christmas-kicker {
+  align-items: center;
+  color: var(--christmas-gold);
+  display: inline-flex;
+  font-family: var(--font-display), sans-serif;
+  font-size: 18px;
+  gap: 8px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.christmas-intro h1 {
+  color: var(--christmas-ink);
+  font-family: Georgia, serif;
+  font-size: clamp(52px, 8vw, 106px);
+  font-weight: 400;
+  letter-spacing: -0.05em;
+  line-height: 0.9;
+  margin-top: 20px;
+}
+
+.christmas-intro h1 em {
+  color: var(--christmas-gold);
+  display: block;
+  font-style: italic;
+}
+
+.christmas-intro-text {
+  color: rgba(232, 223, 191, 0.8);
+  font-size: clamp(16px, 2vw, 21px);
+  line-height: 1.5;
+  margin-top: 24px;
+  max-width: 520px;
+}
+
+.christmas-intro-actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.christmas-primary-action,
+.christmas-secondary-action {
+  align-items: center;
+  display: inline-flex;
+  font-family: var(--font-display), sans-serif;
+  gap: 9px;
+  justify-content: center;
+  letter-spacing: 0.04em;
+  padding: 13px 18px;
+  text-transform: uppercase;
+}
+
+.christmas-primary-action {
+  background: var(--christmas-gold);
+  color: var(--christmas-black);
+}
+
+.christmas-secondary-action {
+  border: 1px solid rgba(232, 223, 191, 0.7);
+  color: var(--christmas-ink);
+}
+
+.christmas-intro-art {
+  aspect-ratio: 2 / 3;
+  border: 1px solid rgba(232, 223, 191, 0.55);
+  box-shadow: 0 0 0 8px rgba(182, 189, 88, 0.08);
+  overflow: hidden;
+  position: relative;
+}
+
+.christmas-intro-art img,
+.christmas-slider-poster img,
+.christmas-mobile-poster img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.christmas-menu-sliders { margin: 42px auto 0; max-width: 1180px; }
+.christmas-slider-desktop { background: var(--christmas-black); padding: 24px; }
+.christmas-slider-layout { display: grid; gap: clamp(24px, 5vw, 70px); grid-template-columns: minmax(230px, 0.8fr) minmax(0, 1.2fr); }
+.christmas-slider-poster { aspect-ratio: 2 / 3; max-height: 700px; overflow: hidden; position: relative; }
+.christmas-slider-copy { align-self: center; padding: 10px clamp(4px, 2vw, 28px) 10px 0; }
+.christmas-slider-copy h2,
+.christmas-mobile-copy h2 { color: var(--christmas-ink); font-family: Georgia, serif; font-size: clamp(42px, 5vw, 76px); font-weight: 400; line-height: 0.95; margin-top: 12px; }
+.christmas-slide-label { color: var(--christmas-gold); font-family: var(--font-display), sans-serif; font-size: clamp(22px, 3vw, 34px); letter-spacing: 0.08em; margin-top: 18px; text-transform: uppercase; }
+.christmas-menu-items { margin-top: 22px; }
+.christmas-menu-item { align-items: end; display: flex; gap: 10px; padding: 11px 0; }
+.christmas-menu-item > div { min-width: 0; }
+.christmas-menu-item strong { display: block; font-size: clamp(14px, 1.3vw, 18px); font-weight: 500; line-height: 1.2; }
+.christmas-menu-item div span { color: rgba(232, 223, 191, 0.6); display: block; font-size: 12px; margin-top: 3px; }
+.christmas-menu-dots { border-bottom: 1px dotted rgba(182, 189, 88, 0.8); flex: 1; margin-bottom: 5px; }
+.christmas-menu-item b { color: var(--christmas-gold); flex: 0 0 auto; font-size: 17px; font-weight: 700; }
+.christmas-slide-note { color: rgba(232, 223, 191, 0.68); font-size: 14px; font-style: italic; margin-top: 20px; }
+.christmas-slider-controls { align-items: center; display: flex; gap: 14px; justify-content: center; margin-top: 24px; }
+.christmas-slider-controls > button { align-items: center; border: 1px solid rgba(182, 189, 88, 0.7); color: var(--christmas-gold); display: inline-flex; height: 38px; justify-content: center; width: 38px; }
+.christmas-slider-dots { display: flex; gap: 8px; }
+.christmas-slider-dots button { background: rgba(232, 223, 191, 0.4); border-radius: 999px; height: 8px; width: 8px; }
+.christmas-slider-dots button.is-active { background: var(--christmas-gold); width: 28px; }
+.christmas-slider-mobile { display: none; }
+.christmas-contact-card { background: var(--christmas-black); margin-top: 42px; max-width: 760px; padding: 32px; text-align: center; }
+.christmas-contact-card h2 { color: var(--christmas-ink); font-family: Georgia, serif; font-size: clamp(30px, 4vw, 52px); font-weight: 400; margin: 10px 0; }
+.christmas-contact-card p:not(.christmas-kicker) { color: rgba(232, 223, 191, 0.72); }
+.christmas-contact-card .christmas-primary-action { margin-top: 22px; }
+
+@media (max-width: 640px) {
+  .christmas-page { padding: 20px 10px 60px; }
+  .christmas-intro { display: flex; flex-direction: column-reverse; gap: 24px; padding: 22px 18px 26px; }
+  .christmas-intro-art { max-width: 330px; width: 88vw; }
+  .christmas-intro-copy { text-align: center; }
+  .christmas-intro-copy .christmas-kicker { justify-content: center; font-size: 15px; }
+  .christmas-intro h1 { font-size: clamp(48px, 15vw, 72px); margin-top: 12px; }
+  .christmas-intro-text { font-size: 15px; margin: 16px auto 0; }
+  .christmas-intro-actions { justify-content: center; margin-top: 20px; }
+  .christmas-primary-action, .christmas-secondary-action { font-size: 15px; padding: 11px 14px; }
+  .christmas-slider-desktop { display: none; }
+  .christmas-slider-mobile { background: var(--christmas-black); display: block; padding: 12px; }
+  .christmas-mobile-poster { aspect-ratio: 2 / 3; max-height: 530px; overflow: hidden; position: relative; }
+  .christmas-mobile-copy { padding: 22px 8px 8px; }
+  .christmas-mobile-copy .christmas-kicker { font-size: 14px; }
+  .christmas-mobile-copy h2 { font-size: 45px; }
+  .christmas-slide-label { font-size: 25px; margin-top: 10px; }
+  .christmas-menu-items { margin-top: 12px; }
+  .christmas-menu-item { gap: 6px; padding: 9px 0; }
+  .christmas-menu-item strong { font-size: 13px; }
+  .christmas-menu-item div span { font-size: 10px; }
+  .christmas-menu-item b { font-size: 14px; }
+  .christmas-slide-note { font-size: 12px; margin-top: 12px; }
+  .christmas-contact-card { margin-top: 24px; padding: 26px 18px; }
+  .christmas-contact-card h2 { font-size: 36px; }
+  .christmas-contact-card p:not(.christmas-kicker) { font-size: 13px; }
+}
+
 .snowfall {
   inset: 0;
   overflow: hidden;

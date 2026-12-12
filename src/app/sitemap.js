@@ -16,6 +16,7 @@ export default function sitemap() {
     page("/carta", 0.9, "daily"),
     page("/promociones", 0.85, "weekly"),
     page("/novedades", 0.75, "weekly"),
+    page("/menu-navidad", 0.8, "weekly"),
     page("/blog", 0.65, "weekly"),
     page("/sobre-rustibo", 0.4, "yearly"),
     page("/aviso-legal", 0.25, "yearly"),
