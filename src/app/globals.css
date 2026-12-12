@@ -168,18 +168,10 @@
   background-position: center;
 }
 
-@media (min-width: 1024px) {
-  .christmas-category-hero::after {
-    background: linear-gradient(90deg, rgba(26, 74, 46, 0.78) 0%, rgba(26, 74, 46, 0.42) 36%, rgba(26, 74, 46, 0.08) 67%, transparent 100%);
-    content: "";
-    inset: 0;
-    pointer-events: none;
-    position: absolute;
-  }
-
-  .christmas-category-hero-content {
-    z-index: 1;
-  }
+.christmas-category-hero-overlay {
+  background: linear-gradient(90deg, rgba(26, 74, 46, 0.88) 0%, rgba(26, 74, 46, 0.58) 42%, rgba(26, 74, 46, 0.2) 72%, transparent 100%);
+  pointer-events: none;
+  z-index: 1;
 }
 
 .christmas-menu-sliders { margin: 42px auto 0; max-width: 1180px; }

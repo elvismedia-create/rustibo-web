@@ -24,6 +24,7 @@ export default function MenuNavidadPage() {
             className="category-hero-media absolute inset-0 bg-cover bg-center"
             style={{ backgroundImage: "url('/images/menu-navidad-rustibo-alzira-2026.webp')" }}
           />
+          <div className="christmas-category-hero-overlay absolute inset-0" aria-hidden="true" />
           <div className="category-hero-content christmas-category-hero-content relative z-10 max-w-lg px-6 py-10 sm:px-10 lg:px-14 lg:py-12">
             <p className="christmas-kicker"><Sparkles size={17} /> Edición especial</p>
             <h1 className="category-hero-title mt-3 uppercase leading-none">Cena de Navidad</h1>
