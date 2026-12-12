@@ -182,7 +182,21 @@
   margin: 42px auto 0;
   max-width: 1180px;
   padding: clamp(24px, 5vw, 58px);
+  position: relative;
 }
+
+.christmas-menu-complete::before,
+.christmas-menu-complete::after {
+  color: var(--christmas-gold);
+  content: "✦";
+  font-family: Georgia, serif;
+  font-size: 28px;
+  position: absolute;
+  top: 24px;
+}
+
+.christmas-menu-complete::before { left: 28px; }
+.christmas-menu-complete::after { right: 28px; }
 
 .christmas-menu-complete-heading {
   border-bottom: 1px solid rgba(182, 189, 88, 0.38);
@@ -211,11 +225,25 @@
 }
 
 .christmas-menu-section {
-  padding: 30px clamp(16px, 3vw, 36px) 12px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(182, 189, 88, 0.25);
+  margin: 28px 12px 0;
+  padding: 28px clamp(16px, 3vw, 36px) 18px;
+  position: relative;
 }
 
 .christmas-menu-section + .christmas-menu-section {
-  border-left: 1px solid rgba(182, 189, 88, 0.28);
+  border-left: 1px solid rgba(182, 189, 88, 0.25);
+}
+
+.christmas-menu-section::before {
+  background: linear-gradient(90deg, transparent, var(--christmas-gold), transparent);
+  content: "";
+  height: 1px;
+  left: 18%;
+  position: absolute;
+  top: -1px;
+  width: 64%;
 }
 
 .christmas-menu-section-heading {
@@ -225,10 +253,17 @@
 }
 
 .christmas-menu-section-heading > span {
+  border: 1px solid rgba(182, 189, 88, 0.65);
+  border-radius: 50%;
   color: var(--christmas-gold);
+  display: inline-flex;
   font-family: Georgia, serif;
   font-size: 24px;
+  height: 42px;
+  justify-content: center;
   line-height: 1;
+  padding-top: 8px;
+  width: 42px;
 }
 
 .christmas-menu-section-heading p {
@@ -272,6 +307,17 @@
   font-size: 12px;
   line-height: 1.4;
   margin-top: 18px;
+  padding-top: 14px;
+  position: relative;
+}
+
+.christmas-menu-section .christmas-slide-note::before {
+  color: var(--christmas-gold);
+  content: "—  ✦  —";
+  display: block;
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  margin-bottom: 6px;
 }
 
 .christmas-slider-desktop { background: var(--christmas-black); padding: 24px; }
@@ -316,7 +362,7 @@
   .christmas-menu-complete-heading h2 { font-size: 42px; }
   .christmas-menu-complete-heading > p:last-child { font-size: 13px; }
   .christmas-menu-sections { display: block; }
-  .christmas-menu-section { padding: 24px 4px 8px; }
+  .christmas-menu-section { margin: 24px 0 0; padding: 24px 14px 14px; }
   .christmas-menu-section + .christmas-menu-section { border-left: 0; border-top: 1px solid rgba(182, 189, 88, 0.28); }
   .christmas-menu-section-heading h3 { font-size: 34px; }
   .christmas-menu-section .christmas-menu-item { min-height: 58px; }
