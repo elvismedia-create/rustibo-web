@@ -169,7 +169,7 @@
 }
 
 .christmas-category-hero-overlay {
-  background: linear-gradient(90deg, rgba(26, 74, 46, 0.88) 0%, rgba(26, 74, 46, 0.58) 42%, rgba(26, 74, 46, 0.2) 72%, transparent 100%);
+  background: linear-gradient(90deg, rgba(26, 74, 46, 0.75) 0%, rgba(26, 74, 46, 0.49) 42%, rgba(26, 74, 46, 0.17) 52%, transparent 60%);
   pointer-events: none;
   z-index: 1;
 }
