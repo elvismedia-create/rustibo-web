@@ -175,6 +175,105 @@
 }
 
 .christmas-menu-sliders { margin: 42px auto 0; max-width: 1180px; }
+.christmas-menu-complete {
+  background: linear-gradient(145deg, #171d19, #0d100f);
+  border: 1px solid rgba(182, 189, 88, 0.65);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.24);
+  margin: 42px auto 0;
+  max-width: 1180px;
+  padding: clamp(24px, 5vw, 58px);
+}
+
+.christmas-menu-complete-heading {
+  border-bottom: 1px solid rgba(182, 189, 88, 0.38);
+  padding-bottom: 26px;
+  text-align: center;
+}
+
+.christmas-menu-complete-heading h2 {
+  color: var(--christmas-ink);
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 5vw, 68px);
+  font-weight: 400;
+  line-height: 0.95;
+  margin-top: 9px;
+}
+
+.christmas-menu-complete-heading > p:last-child {
+  color: rgba(232, 223, 191, 0.7);
+  margin-top: 10px;
+}
+
+.christmas-menu-sections {
+  display: grid;
+  gap: 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.christmas-menu-section {
+  padding: 30px clamp(16px, 3vw, 36px) 12px;
+}
+
+.christmas-menu-section + .christmas-menu-section {
+  border-left: 1px solid rgba(182, 189, 88, 0.28);
+}
+
+.christmas-menu-section-heading {
+  align-items: flex-start;
+  display: flex;
+  gap: 14px;
+}
+
+.christmas-menu-section-heading > span {
+  color: var(--christmas-gold);
+  font-family: Georgia, serif;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.christmas-menu-section-heading p {
+  color: var(--christmas-gold);
+  font-family: var(--font-display), sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.christmas-menu-section-heading h3 {
+  color: var(--christmas-ink);
+  font-family: Georgia, serif;
+  font-size: clamp(26px, 3vw, 38px);
+  font-weight: 400;
+  line-height: 1;
+  margin-top: 5px;
+}
+
+.christmas-menu-section .christmas-menu-items {
+  margin-top: 22px;
+}
+
+.christmas-menu-section .christmas-menu-item {
+  align-items: flex-end;
+  border-bottom: 1px solid rgba(232, 223, 191, 0.12);
+  gap: 8px;
+  min-height: 66px;
+  padding: 12px 0;
+}
+
+.christmas-menu-section .christmas-menu-item strong {
+  font-size: 15px;
+}
+
+.christmas-menu-section .christmas-menu-item b {
+  font-size: 16px;
+}
+
+.christmas-menu-section .christmas-slide-note {
+  font-size: 12px;
+  line-height: 1.4;
+  margin-top: 18px;
+}
+
 .christmas-slider-desktop { background: var(--christmas-black); padding: 24px; }
 .christmas-slider-layout { display: grid; gap: clamp(24px, 5vw, 70px); grid-template-columns: minmax(230px, 0.8fr) minmax(0, 1.2fr); }
 .christmas-slider-poster { aspect-ratio: 2 / 3; max-height: 700px; overflow: hidden; position: relative; }
@@ -212,6 +311,17 @@
   .christmas-intro-actions { justify-content: center; margin-top: 20px; }
   .christmas-primary-action, .christmas-secondary-action { font-size: 15px; padding: 11px 14px; }
   .christmas-slider-desktop { display: none; }
+  .christmas-menu-complete { margin-top: 24px; padding: 24px 16px; }
+  .christmas-menu-complete-heading { padding-bottom: 20px; }
+  .christmas-menu-complete-heading h2 { font-size: 42px; }
+  .christmas-menu-complete-heading > p:last-child { font-size: 13px; }
+  .christmas-menu-sections { display: block; }
+  .christmas-menu-section { padding: 24px 4px 8px; }
+  .christmas-menu-section + .christmas-menu-section { border-left: 0; border-top: 1px solid rgba(182, 189, 88, 0.28); }
+  .christmas-menu-section-heading h3 { font-size: 34px; }
+  .christmas-menu-section .christmas-menu-item { min-height: 58px; }
+  .christmas-menu-section .christmas-menu-item strong { font-size: 13px; }
+  .christmas-menu-section .christmas-menu-item b { font-size: 14px; }
   .christmas-slider-mobile { background: var(--christmas-black); display: block; padding: 12px; }
   .christmas-mobile-poster { aspect-ratio: 2 / 3; max-height: 530px; overflow: hidden; position: relative; }
   .christmas-mobile-copy { padding: 22px 8px 8px; }
