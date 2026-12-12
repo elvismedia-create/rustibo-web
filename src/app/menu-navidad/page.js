@@ -24,7 +24,7 @@ export default function MenuNavidadPage() {
             className="category-hero-media absolute inset-0 bg-cover bg-center"
             style={{ backgroundImage: "url('/images/menu-navidad-rustibo-alzira-2026.webp')" }}
           />
-          <div className="category-hero-content relative z-10 max-w-lg px-6 py-10 sm:px-10 lg:px-14 lg:py-12">
+          <div className="category-hero-content christmas-category-hero-content relative z-10 max-w-lg px-6 py-10 sm:px-10 lg:px-14 lg:py-12">
             <p className="christmas-kicker"><Sparkles size={17} /> Edición especial</p>
             <h1 className="category-hero-title mt-3 uppercase leading-none">Cena de Navidad</h1>
             <p className="category-hero-description mt-4 font-normal leading-relaxed text-[var(--color-white)]">Un menú especial para compartir, celebrar y terminar el año con sabor Rustibó.</p>

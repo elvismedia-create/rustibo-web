@@ -160,6 +160,20 @@
   background-position: center;
 }
 
+@media (min-width: 1024px) {
+  .christmas-category-hero::after {
+    background: linear-gradient(90deg, rgba(26, 74, 46, 0.78) 0%, rgba(26, 74, 46, 0.42) 36%, rgba(26, 74, 46, 0.08) 67%, transparent 100%);
+    content: "";
+    inset: 0;
+    pointer-events: none;
+    position: absolute;
+  }
+
+  .christmas-category-hero-content {
+    z-index: 1;
+  }
+}
+
 .christmas-menu-sliders { margin: 42px auto 0; max-width: 1180px; }
 .christmas-slider-desktop { background: var(--christmas-black); padding: 24px; }
 .christmas-slider-layout { display: grid; gap: clamp(24px, 5vw, 70px); grid-template-columns: minmax(230px, 0.8fr) minmax(0, 1.2fr); }
